@@ -11,9 +11,6 @@
   "author": "",
   "license": "ISC",
   "type": "commonjs",
-  "devDependencies": {
-    "vite": "^8.4.6"
-  },
   "dependencies": {
     "firebase": "^13.5.1"
   }

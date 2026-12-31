@@ -189,7 +189,7 @@ logoutBtn.addEventListener("click", async () => {
     // Ignore
   }
   localStorage.removeItem(KEY_SESSION_LOCAL);
-  window.location.replace("index.html");
+  window.location.replace("./index.html");
 });
 
 // ---------------- Web Audio Synth SFX (zero external files) ----------------

@@ -61,7 +61,7 @@ if (!currentUser) {
   // Let Firebase check once before bouncing, in case user just signed in via popup
   setTimeout(() => {
     if (!currentUser && !firebaseUserRef) {
-      window.location.replace("index.html");
+      window.location.replace("./index.html");
     }
   }, 1600);
 }
@@ -852,7 +852,7 @@ async function handleLogout() {
     // Ignore if already signed out of Firebase
   }
   localStorage.removeItem(KEY_SESSION_LOCAL);
-  window.location.replace("index.html");
+  window.location.replace("./index.html");
 }
 
 logoutBtn.addEventListener("click", handleLogout);
@@ -1092,5 +1092,5 @@ watchFirebaseAuth(async (firebaseUser) => {
 
   // Not authenticated in Firebase → redirect back to login page
   localStorage.removeItem(KEY_SESSION_LOCAL);
-  window.location.replace("index.html");
+  window.location.replace("./index.html");
 });

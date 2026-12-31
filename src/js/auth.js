@@ -166,7 +166,7 @@ function mirrorSessionToLocal(userData, remember = true) {
 function redirectToHome() {
   isRedirecting = true;
   setTimeout(() => {
-    window.location.href = "home.html";
+    window.location.href = "./home.html";
   }, 420);
 }
 
@@ -539,7 +539,7 @@ document.querySelectorAll(".sso-btn[data-provider='Google']").forEach((btn) => {
 
 // ---------------- Welcome State Buttons ----------------
 enterLobbyBtn.addEventListener("click", () => {
-  window.location.href = "home.html";
+  window.location.href = "./home.html";
 });
 
 signOutBtn.addEventListener("click", async () => {
